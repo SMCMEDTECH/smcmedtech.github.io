@@ -1,0 +1,674 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>SMCMEDTECH</title>
+<meta name="description" content="SMCMEDTECH is a hospital information system for small hospitals and clinics in Uganda.">
+<style>html{color-scheme:light}body{margin:0;font-size:14px}[hidden]{display:none!important}</style>
+</head>
+<body>
+
+<meta name="claude:search" content="Showcase website for SMCMEDTECH, a hospital information system for small hospitals and clinics in Uganda. Sage green and off-white page with a serif headline, a left navigation pane, screens shown inside a tilted laptop and an iPhone, other projects, a request-a-demo form and contact numbers. Also known as a company or product landing page.">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@500&display=swap">
+<style>
+/* Layout: a left navigation pane beside one long page. A large sage hero card with fading background photos and a tilted laptop and iPhone, then calm sections that fade in as they come into view. */
+:root {
+  --bg: #f7f5ef;
+  --surface: #fffdf8;
+  --ink: #1c2b21;
+  --muted: #55645a;
+  --line: #e2dfd2;
+  --sage: #9caf88;
+  --sage-soft: #e8eddf;
+  --sage-text: #3f5c30;
+  --red: #e8412c;
+  --red-button: #d2371f;
+  --on-red: #ffffff;
+  --hero-bg: #9caf88;
+  --hero-ink: #1c2b21;
+  --hero-muted: #2c3f31;
+  --band-bg: #223427;
+  --band-ink: #f4f2ea;
+  --band-muted: #b9c8b2;
+  --t-critical: #c62828;
+  --t-very: #d9480f;
+  --t-urgent: #e8b800;
+  --t-standard: #2f8f55;
+  --shadow: 0 1px 2px rgba(28, 43, 33, .06), 0 14px 34px rgba(28, 43, 33, .10);
+  --font-display: "Instrument Serif", "Iowan Old Style", Georgia, serif;
+  --font-body: "Inter", "Segoe UI", system-ui, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, Consolas, monospace;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #101812;
+    --surface: #172119;
+    --ink: #eef2e8;
+    --muted: #a6b5a3;
+    --line: #2a392d;
+    --sage-soft: #1d2b20;
+    --sage-text: #b6c9a2;
+    --red-button: #ff6a55;
+    --on-red: #1a0b08;
+    --band-bg: #0b1a11;
+    --shadow: 0 1px 2px rgba(0, 0, 0, .4), 0 14px 34px rgba(0, 0, 0, .5);
+    color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #101812;
+  --surface: #172119;
+  --ink: #eef2e8;
+  --muted: #a6b5a3;
+  --line: #2a392d;
+  --sage-soft: #1d2b20;
+  --sage-text: #b6c9a2;
+  --red-button: #ff6a55;
+  --on-red: #1a0b08;
+  --band-bg: #0b1a11;
+  --shadow: 0 1px 2px rgba(0, 0, 0, .4), 0 14px 34px rgba(0, 0, 0, .5);
+  color-scheme: dark;
+}
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+body { background: var(--bg); color: var(--ink); font-family: var(--font-body); font-size: 1rem; line-height: 1.6; -webkit-text-size-adjust: 100%; }
+img { display: block; max-width: 100%; height: auto; }
+figure { margin: 0; }
+a { color: var(--sage-text); text-underline-offset: .18em; }
+a:focus-visible, .button:focus-visible { outline: 3px solid var(--red); outline-offset: 3px; border-radius: 999px; }
+h1, h2, h3 { font-family: var(--font-display); font-weight: 400; line-height: 1.04; letter-spacing: -.01em; text-wrap: balance; margin: 0; }
+h1 em, h2 em, h3 em { font-style: italic; }
+p { margin: 0; }
+ul, ol { margin: 0; padding: 0; }
+li { list-style: none; }
+
+.wrap { width: 100%; max-width: 1180px; margin-inline: auto; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); }
+.section { padding-block: clamp(3.5rem, 8vw, 6.5rem); }
+.section + .section { border-top: 1px solid var(--line); }
+.kicker { display: inline-flex; align-items: center; gap: .7rem; font-size: .75rem; font-weight: 600; letter-spacing: .16em; text-transform: uppercase; color: var(--sage-text); }
+.kicker::before { content: ""; width: 1.6rem; height: 2px; background: var(--red); }
+.section-head { display: grid; gap: 1rem; max-width: 44rem; margin-bottom: clamp(2.2rem, 4vw, 3.4rem); }
+.section-head h2 { font-size: clamp(2.5rem, 5.2vw, 3.9rem); }
+.section-head p { color: var(--muted); font-size: 1.0625rem; max-width: 38rem; }
+.swash { font-style: italic; padding-bottom: .1em; background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 12' preserveAspectRatio='none'%3E%3Cpath d='M2 8 C 40 2, 90 12, 130 5 S 190 6, 198 4' fill='none' stroke='%23e8412c' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E") no-repeat 0 100% / 100% .28em; }
+
+/* buttons */
+.button { display: inline-flex; align-items: center; justify-content: center; min-height: 3rem; padding: .6rem 1.5rem; border-radius: 999px; border: 2px solid var(--red-button); background: var(--red-button); color: var(--on-red); font: inherit; font-weight: 600; text-decoration: none; cursor: pointer; transition: transform .2s ease, filter .2s ease; }
+.button:hover { filter: brightness(1.06); transform: translateY(-1px); }
+.button.plain { background: transparent; color: var(--ink); border-color: var(--line); }
+.button.plain:hover { background: var(--sage-soft); filter: none; }
+.actions { display: flex; flex-wrap: wrap; gap: .75rem; }
+
+/* navigation pane: a left pane on wide screens, a bar that stays in view on phones */
+.sprite { position: absolute; width: 0; height: 0; overflow: hidden; }
+.icon { fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+.pane { position: sticky; top: env(safe-area-inset-top, 0px); z-index: 20; background: var(--surface); border-bottom: 1px solid var(--line); }
+body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-area-inset-top, 0px); z-index: 30; background: var(--surface); }
+.pane-inner { display: flex; align-items: center; gap: .5rem 1rem; padding-block: .55rem; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); }
+.brand { display: inline-flex; align-items: center; gap: .65rem; flex: none; text-decoration: none; color: var(--ink); }
+.brand-name { font-family: var(--font-display); font-size: 1.55rem; line-height: 1; letter-spacing: .01em; }
+.brand-mark { width: 2.1rem; height: 2.1rem; flex: none; }
+.brand-mark rect { fill: var(--sage); }
+.brand-mark path { fill: #1c2b21; }
+@media (max-width: 30rem) { .brand-name { display: none; } }
+.pane-nav { min-width: 0; flex: 1; overflow-x: auto; scrollbar-width: thin; }
+.pane-nav ul { display: flex; gap: .25rem; width: max-content; }
+.pane-nav a { display: flex; align-items: center; gap: .55rem; padding: .5rem .8rem; border-radius: 999px; color: var(--muted); text-decoration: none; font-weight: 500; font-size: .95rem; white-space: nowrap; }
+.pane-nav .icon { width: 1.15rem; height: 1.15rem; flex: none; }
+.pane-nav a:hover, .pane-nav a[aria-current="true"] { background: var(--sage-soft); color: var(--ink); }
+.pane-nav a[aria-current="true"] .icon { color: var(--red); }
+.pane-foot { display: none; }
+.pane-foot .small { color: var(--muted); font-size: .85rem; overflow-wrap: anywhere; }
+section[id] { scroll-margin-top: 4.5rem; }
+@media (min-width: 64rem) {
+  body::before { display: none; }
+  section[id] { scroll-margin-top: 0; }
+  .shell { display: grid; grid-template-columns: 16.5rem minmax(0, 1fr); align-items: start; }
+  .content { min-width: 0; }
+  .pane { top: 0; height: 100vh; height: 100dvh; border-bottom: 0; border-right: 1px solid var(--line); display: flex; flex-direction: column; overflow-y: auto; }
+  .pane-inner { flex: 1; flex-direction: column; align-items: stretch; gap: 1.8rem; padding-block: 1.5rem; padding-right: 1rem; }
+  .pane-nav { flex: 1; overflow: visible; }
+  .pane-nav ul { flex-direction: column; width: auto; gap: .2rem; }
+  .pane-nav a { padding: .7rem .95rem; }
+  .pane-foot { display: grid; gap: .7rem; }
+}
+
+/* hero: a sage card with fading background photos */
+.hero { padding-block: clamp(1.25rem, 3vw, 2.25rem); }
+.hero-card { position: relative; isolation: isolate; overflow: hidden; border-radius: clamp(20px, 3vw, 32px); background: var(--hero-bg); color: var(--hero-ink); padding: clamp(1.5rem, 4.5vw, 4rem); }
+.hero-bg { position: absolute; inset: 0; z-index: -2; }
+.hero-bg span { position: absolute; inset: 0; background-size: cover; background-position: center; opacity: 0; }
+.hero-bg span:first-child { opacity: 1; }
+.hero-card::before { content: ""; position: absolute; inset: 0; z-index: -1; background: linear-gradient(90deg, rgba(156, 175, 136, .97) 0%, rgba(156, 175, 136, .9) 42%, rgba(156, 175, 136, .55) 100%); }
+.hero-bg .b1 { background-image: url("images/bg-1.jpg"); }
+.hero-bg .b2 { background-image: url("images/bg-2.jpg"); }
+.hero-bg .b3 { background-image: url("images/bg-3.jpg"); }
+.hero-grid { display: grid; gap: clamp(2rem, 5vw, 3rem); grid-template-columns: minmax(0, 1fr); align-items: center; }
+@media (min-width: 80rem) { .hero-grid { grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); } }
+.hero .kicker { color: var(--hero-ink); }
+.hero h1 { font-size: clamp(3.1rem, 7vw, 5.6rem); line-height: .98; }
+.hero-text { display: grid; gap: 1.5rem; justify-items: start; }
+.hero-text .lead { font-size: 1.125rem; color: var(--hero-muted); max-width: 33rem; }
+.hero .button.plain { border-color: rgba(28, 43, 33, .45); color: var(--hero-ink); }
+.hero .button.plain:hover { background: rgba(255, 253, 248, .45); }
+.hero-note { font-size: .85rem; color: var(--hero-muted); }
+
+/* devices: a laptop and an iPhone, tilted in 3D */
+.stage { perspective: 1800px; }
+.hero-devices { position: relative; padding-bottom: 2.5rem; }
+.laptop { width: 100%; max-width: 44rem; margin-inline: auto; transform: rotateY(-10deg) rotateX(4deg); transform-origin: 50% 60%; filter: drop-shadow(0 28px 34px rgba(16, 28, 20, .38)); transition: transform .6s ease; }
+.laptop.tilt-right { transform: rotateY(10deg) rotateX(4deg); }
+.stage:hover .laptop { transform: rotateY(0deg) rotateX(0deg); }
+.laptop-lid { position: relative; padding: 3% 3% 4%; background: linear-gradient(180deg, #2c3531, #161d19); border: 1px solid #3c4842; border-radius: 1rem 1rem .3rem .3rem; }
+.laptop-lid::before { content: ""; position: absolute; top: 1.3%; left: 50%; width: .4rem; height: .4rem; border-radius: 50%; background: #0a0f0c; transform: translateX(-50%); box-shadow: 0 0 0 2px #232c27; }
+.laptop-screen { position: relative; aspect-ratio: 16 / 10; overflow: hidden; border-radius: .3rem; background: #fff; }
+.laptop-screen img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: top left; }
+.laptop-base { position: relative; height: 1rem; margin-inline: -4%; background: linear-gradient(180deg, #dfe3dd 0%, #b3bab3 70%, #8d948d 100%); border-radius: 0 0 1.4rem 1.4rem / 0 0 .9rem .9rem; }
+.laptop-base::before { content: ""; position: absolute; top: 0; left: 50%; width: 18%; height: .38rem; transform: translateX(-50%); background: #8a918a; border-radius: 0 0 .6rem .6rem; }
+.fade-set img { opacity: 0; }
+.fade-set img:first-child { opacity: 1; }
+
+.iphone { position: relative; width: 100%; max-width: 15rem; aspect-ratio: 9 / 19.2; padding: .5rem; background: #141b17; border: 2px solid #3a463f; border-radius: 2.5rem; box-shadow: 0 28px 40px rgba(16, 28, 20, .38), inset 0 0 0 2px #0b100d; transform: rotateY(-12deg) rotateX(3deg); transition: transform .6s ease; }
+.iphone.tilt-right { transform: rotateY(12deg) rotateX(3deg); }
+.stage:hover .iphone { transform: rotateY(0deg) rotateX(0deg); }
+.iphone::after { content: ""; position: absolute; right: -5px; top: 24%; width: 3px; height: 12%; background: #3a463f; border-radius: 2px; }
+.iphone-screen { position: relative; height: 100%; overflow: hidden; border-radius: 2rem; background: #fff; }
+.iphone-screen::before { content: ""; position: absolute; top: .5rem; left: 50%; z-index: 2; width: 30%; height: 1.05rem; transform: translateX(-50%); background: #000; border-radius: 1rem; }
+.iphone-screen img { width: 100%; height: 100%; object-fit: cover; object-position: top; }
+.hero-devices .iphone { position: absolute; right: 2%; bottom: 0; width: 25%; max-width: 11rem; }
+@media (max-width: 40rem) { .laptop, .laptop.tilt-right { transform: rotateY(-5deg) rotateX(2deg); } .iphone { transform: rotateY(-6deg); } }
+
+/* facts */
+.facts ul { display: grid; grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr)); gap: 0 2.5rem; }
+.facts li { padding-block: 1.6rem; border-top: 2px solid var(--ink); }
+.facts h2 { font-family: var(--font-body); font-size: 1.05rem; font-weight: 600; letter-spacing: 0; margin-bottom: .45rem; }
+.facts p { color: var(--muted); font-size: .98rem; }
+.facts { padding-block: clamp(1.5rem, 3vw, 2.5rem) 0; }
+
+/* projects */
+.status { display: inline-flex; align-items: center; gap: .5rem; width: fit-content; padding: .2rem .7rem .2rem .55rem; border: 1px solid var(--line); border-radius: 999px; background: var(--surface); font-size: .75rem; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.status::before { content: ""; width: .55rem; height: .55rem; border-radius: 50%; background: var(--t-standard); }
+.status.testing::before { background: var(--red); }
+.status.planned::before { background: transparent; border: 2px solid var(--muted); }
+.project-main { display: grid; gap: 1.75rem 3rem; grid-template-columns: minmax(0, 1fr); padding: clamp(1.5rem, 3.5vw, 2.5rem); background: var(--sage-soft); border-radius: 24px; }
+@media (min-width: 72rem) { .project-main { grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); } }
+.project-main > div { display: grid; gap: .8rem; align-content: start; justify-items: start; }
+.project-main h3 { font-size: clamp(2.4rem, 4vw, 3.2rem); }
+.project-main p { color: var(--muted); }
+.project-main ul { display: grid; gap: .7rem; align-content: center; }
+.project-main li { position: relative; padding-left: 1.6rem; }
+.project-main li::before { content: ""; position: absolute; left: 0; top: .62em; width: .8rem; height: 2px; background: var(--red); }
+.cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr)); gap: 1.25rem; margin-top: 1.25rem; }
+.card { display: grid; gap: .7rem; align-content: start; padding: 1.6rem; background: var(--surface); border: 1px solid var(--line); border-radius: 20px; box-shadow: var(--shadow); }
+.card h3 { font-size: 2rem; }
+.card p { color: var(--muted); }
+.card .small { font-size: .88rem; }
+
+/* screens */
+.screen { display: grid; gap: 2rem 3.5rem; grid-template-columns: minmax(0, 1fr); align-items: center; padding-block: clamp(1.75rem, 3.5vw, 2.75rem); }
+@media (min-width: 80rem) {
+  .screen { grid-template-columns: minmax(0, 4fr) minmax(0, 7fr); }
+  .screen.flip { grid-template-columns: minmax(0, 7fr) minmax(0, 4fr); }
+  .screen.flip .screen-text { order: 2; }
+}
+.screen-text { display: grid; gap: .9rem; justify-items: start; }
+.screen-text h3 { font-size: clamp(2.1rem, 3.4vw, 2.8rem); }
+.screen-text p { color: var(--muted); }
+.screen .stage { display: grid; place-items: center; padding: 1rem 1.25rem 1.5rem; }
+.legend { display: flex; flex-wrap: wrap; gap: .5rem; margin-top: .25rem; }
+.legend li { display: inline-flex; align-items: center; gap: .45rem; padding: .25rem .75rem; border: 1px solid var(--line); border-radius: 999px; font-size: .85rem; background: var(--surface); }
+.legend li::before { content: ""; width: .7rem; height: .7rem; border-radius: 50%; background: var(--dot); }
+.legend .c1 { --dot: var(--t-critical); }
+.legend .c2 { --dot: var(--t-very); }
+.legend .c3 { --dot: var(--t-urgent); }
+.legend .c4 { --dot: var(--t-standard); }
+
+/* covers */
+.tag-inline { font-family: var(--font-mono); font-size: .9em; color: var(--ink); background: var(--sage-soft); padding: .1em .45em; border-radius: 6px; }
+.covers { display: grid; grid-template-columns: repeat(auto-fit, minmax(13.5rem, 1fr)); gap: 0 2.25rem; }
+.covers li { padding-block: 1.4rem; border-top: 1px solid var(--line); }
+.covers h3 { font-family: var(--font-body); font-size: 1.05rem; font-weight: 600; letter-spacing: 0; margin-bottom: .4rem; }
+.covers p { color: var(--muted); font-size: .98rem; }
+
+/* setup */
+.ways { display: grid; gap: 1.25rem; grid-template-columns: minmax(0, 1fr); }
+@media (min-width: 50rem) { .ways { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+.ways li { display: grid; gap: .7rem; align-content: start; padding: 1.8rem; background: var(--surface); border: 1px solid var(--line); border-radius: 20px; box-shadow: var(--shadow); }
+.ways h3 { font-size: 2rem; }
+.ways p { color: var(--muted); }
+
+/* demo request */
+.demo-grid { display: grid; gap: 2rem 3.5rem; grid-template-columns: minmax(0, 1fr); align-items: start; }
+@media (min-width: 72rem) { .demo-grid { grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); } }
+.steps { display: grid; gap: 1.2rem; counter-reset: step; }
+.steps li { position: relative; padding-left: 3rem; color: var(--muted); }
+.steps li strong { display: block; color: var(--ink); font-weight: 600; }
+.steps li::before { counter-increment: step; content: counter(step); position: absolute; left: 0; top: .05rem; width: 2rem; height: 2rem; display: grid; place-items: center; border-radius: 50%; background: var(--sage); color: #1c2b21; font-family: var(--font-display); font-size: 1.2rem; }
+.form { display: grid; gap: 1.15rem; padding: clamp(1.3rem, 3vw, 2.1rem); background: var(--surface); border: 1px solid var(--line); border-radius: 24px; box-shadow: var(--shadow); }
+.field-row { display: grid; gap: 1.15rem; grid-template-columns: repeat(auto-fit, minmax(13rem, 1fr)); }
+.field { display: grid; gap: .4rem; min-width: 0; }
+.field label { font-weight: 600; font-size: .95rem; }
+.field .hint { font-weight: 400; color: var(--muted); }
+.field input, .field select, .field textarea { width: 100%; min-height: 3rem; padding: .7rem .9rem; font: inherit; color: var(--ink); background: var(--bg); border: 1px solid var(--line); border-radius: 12px; }
+.field textarea { min-height: 6.5rem; resize: vertical; }
+.field input:focus-visible, .field select:focus-visible, .field textarea:focus-visible { outline: 3px solid var(--sage); outline-offset: 1px; border-color: var(--sage-text); }
+.form-note { color: var(--muted); font-size: .9rem; }
+.form .button { justify-self: start; }
+.result { display: grid; gap: .9rem; margin-top: 1rem; padding: 1.2rem 1.3rem; background: var(--sage-soft); border: 1px solid var(--sage); border-radius: 20px; }
+.result h3 { font-size: 1.8rem; }
+.preview { white-space: pre-line; padding: .85rem; font-family: var(--font-mono); font-size: .9rem; overflow-wrap: anywhere; background: var(--surface); border: 1px solid var(--line); border-radius: 12px; }
+
+/* contact */
+.contact { padding-block: clamp(2.5rem, 6vw, 4.5rem); }
+.contact-card { background: var(--band-bg); color: var(--band-ink); border-radius: clamp(20px, 3vw, 32px); padding: clamp(1.75rem, 5vw, 4rem); }
+.contact h2 { font-size: clamp(2.5rem, 5.4vw, 4.2rem); max-width: 36rem; }
+.contact .lead { color: var(--band-muted); font-size: 1.0625rem; max-width: 36rem; margin-top: 1rem; }
+.contact-list { display: grid; margin-top: 2.25rem; max-width: 46rem; }
+.contact-row { display: grid; gap: .6rem 1.5rem; grid-template-columns: minmax(0, 1fr); align-items: center; padding-block: 1.1rem; border-top: 1px solid rgba(255, 255, 255, .16); }
+@media (min-width: 40rem) { .contact-row { grid-template-columns: 8rem minmax(0, 1fr) auto; } }
+.contact-row .label { color: var(--band-muted); font-size: .9rem; }
+.contact-row .value { font-family: var(--font-mono); font-size: 1.1rem; overflow-wrap: anywhere; user-select: all; }
+.contact-row .button { justify-self: start; background: var(--band-ink); border-color: var(--band-ink); color: var(--band-bg); }
+.contact .button:focus-visible { outline-color: var(--band-ink); }
+
+.site-foot { padding-block: 1.6rem 2.2rem; color: var(--muted); font-size: .9rem; }
+.site-foot .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .5rem 2rem; }
+
+/* fading: the hero photos and laptop screens cross-fade, and sections fade in as they come into view */
+@media (prefers-reduced-motion: no-preference) {
+  .hero-bg span { animation: photo 24s infinite backwards; }
+  .hero-bg .b1 { animation-delay: -1s; }
+  .hero-bg .b2 { animation-delay: 7s; }
+  .hero-bg .b3 { animation-delay: 15s; }
+  @keyframes photo { 0% { opacity: 0; } 5% { opacity: 1; } 33.3% { opacity: 1; } 38.3% { opacity: 0; } 100% { opacity: 0; } }
+  .fade-set img { animation: screen 15s infinite backwards; }
+  .fade-set img:nth-child(1) { animation-delay: -1s; }
+  .fade-set img:nth-child(2) { animation-delay: 4s; }
+  .fade-set img:nth-child(3) { animation-delay: 9s; }
+  @keyframes screen { 0% { opacity: 0; } 6.7% { opacity: 1; } 33.3% { opacity: 1; } 40% { opacity: 0; } 100% { opacity: 0; } }
+  .hero-text > * { animation: rise .9s ease-out backwards; }
+  .hero-text > :nth-child(2) { animation-delay: .12s; }
+  .hero-text > :nth-child(3) { animation-delay: .24s; }
+  .hero-text > :nth-child(4) { animation-delay: .36s; }
+  .hero-devices { animation: rise 1.1s .3s ease-out backwards; }
+  @keyframes rise { from { opacity: 0; transform: translateY(26px); } to { opacity: 1; transform: none; } }
+  @supports (animation-timeline: view()) {
+    .reveal { animation: appear linear both; animation-timeline: view(); animation-range: entry 0% entry 40%; }
+    @keyframes appear { from { opacity: .3; transform: translateY(28px); } to { opacity: 1; transform: none; } }
+  }
+}
+</style>
+
+<svg class="sprite" aria-hidden="true" focusable="false">
+  <symbol id="i-home" viewBox="0 0 24 24"><path d="M3 11l9-8 9 8M5 10v10h5v-6h4v6h5V10"></path></symbol>
+  <symbol id="i-folder" viewBox="0 0 24 24"><path d="M3 6h7l2 2h9v11H3z"></path></symbol>
+  <symbol id="i-screen" viewBox="0 0 24 24"><path d="M3 5h18v12H3zM9 21h6M12 17v4"></path></symbol>
+  <symbol id="i-grid" viewBox="0 0 24 24"><path d="M4 4h7v7H4zM13 4h7v7h-7zM4 13h7v7H4zM13 13h7v7h-7z"></path></symbol>
+  <symbol id="i-server" viewBox="0 0 24 24"><path d="M4 4h16v6H4zM4 14h16v6H4zM8 7h.01M8 17h.01"></path></symbol>
+  <symbol id="i-calendar" viewBox="0 0 24 24"><path d="M4 6h16v14H4zM4 10h16M8 3v4M16 3v4"></path></symbol>
+  <symbol id="i-phone" viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"></path></symbol>
+</svg>
+
+<div class="shell">
+<aside class="pane" aria-label="Site navigation">
+  <div class="pane-inner">
+    <a class="brand" href="#top" aria-label="SMCMEDTECH home">
+      <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true" focusable="false"><rect width="32" height="32" rx="9"></rect><path d="M13 7h6v6h6v6h-6v6h-6v-6H7v-6h6z"></path></svg>
+      <span class="brand-name">SMCMEDTECH</span>
+    </a>
+    <nav class="pane-nav" aria-label="Main">
+      <ul>
+        <li><a href="#top"><svg class="icon" aria-hidden="true"><use href="#i-home"></use></svg>Overview</a></li>
+        <li><a href="#projects"><svg class="icon" aria-hidden="true"><use href="#i-folder"></use></svg>Projects</a></li>
+        <li><a href="#screens"><svg class="icon" aria-hidden="true"><use href="#i-screen"></use></svg>See it working</a></li>
+        <li><a href="#covers"><svg class="icon" aria-hidden="true"><use href="#i-grid"></use></svg>What it covers</a></li>
+        <li><a href="#setup"><svg class="icon" aria-hidden="true"><use href="#i-server"></use></svg>How it runs</a></li>
+        <li><a href="#demo"><svg class="icon" aria-hidden="true"><use href="#i-calendar"></use></svg>Request a demo</a></li>
+        <li><a href="#contact"><svg class="icon" aria-hidden="true"><use href="#i-phone"></use></svg>Contact</a></li>
+      </ul>
+    </nav>
+    <div class="pane-foot">
+      <a class="button" href="#demo">Request a demo</a>
+      <p class="small">WhatsApp 0757 454 025</p>
+    </div>
+  </div>
+</aside>
+
+<div class="content">
+<main>
+  <section class="hero" id="top" aria-labelledby="hero-title">
+    <div class="wrap">
+      <div class="hero-card">
+        <div class="hero-bg" aria-hidden="true"><span class="b1"></span><span class="b2"></span><span class="b3"></span></div>
+        <div class="hero-grid">
+          <div class="hero-text">
+            <span class="kicker">Hospital information system</span>
+            <h1 id="hero-title">Hospital records without the <em class="swash">paperwork</em>.</h1>
+            <p class="lead">SMCMEDTECH is made for small hospitals and clinics. Triage, doctors, laboratory, pharmacy, wards and the cashier all work in one place, on your own computers.</p>
+            <div class="actions">
+              <a class="button" href="#demo">Request a demo</a>
+              <a class="button plain" href="#screens">See the screens</a>
+            </div>
+            <p class="hero-note">Screens on this page show made-up demonstration patients.</p>
+          </div>
+          <div class="stage hero-devices">
+            <div class="laptop">
+              <div class="laptop-lid">
+                <div class="laptop-screen fade-set">
+                  <img src="images/dashboard.webp" width="1280" height="900" alt="The SMCMEDTECH dashboard with colour-coded tiles for patients, money and pharmacy stock, and a list of wards.">
+                  <img src="images/queue.webp" width="1280" height="760" alt="The doctor's room queue with the most urgent patients first.">
+                  <img src="images/reports.webp" width="1280" height="1000" alt="The reports page with coloured cards for money, patient and performance reports.">
+                </div>
+              </div>
+              <div class="laptop-base"></div>
+            </div>
+            <div class="iphone">
+              <div class="iphone-screen"><img src="images/phone.webp" width="390" height="800" alt="The dashboard on an iPhone-sized screen."></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="facts" aria-label="Why clinics choose it">
+    <div class="wrap">
+      <ul>
+        <li class="reveal"><h2>Works without internet</h2><p>Install it on a Windows computer. Other computers on the same Wi-Fi open it in a browser.</p></li>
+        <li class="reveal"><h2>One payment</h2><p>No monthly fee. You pay once and the clinic uses it as it likes.</p></li>
+        <li class="reveal"><h2>Records stay with you</h2><p>Patient records are kept on your own computer, with automatic backups.</p></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="section" id="projects" aria-labelledby="projects-title">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="kicker">Our projects</span>
+        <h2 id="projects-title">Systems that take paper <em>out</em> of small facilities.</h2>
+        <p>SMCMEDTECH is built and tested with working clinicians. More systems are on the way.</p>
+      </div>
+
+      <article class="project-main reveal" aria-labelledby="p-smc">
+        <div>
+          <span class="status">Available now</span>
+          <h3 id="p-smc">SMCMEDTECH</h3>
+          <p>A hospital information system for outpatients, inpatients, maternity, laboratory, scans, pharmacy and billing. One system for the whole facility, with a separate sign-in for every member of staff.</p>
+        </div>
+        <ul>
+          <li>Colour-coded triage with alerts for critical patients</li>
+          <li>Automatic bills from the first step of the consultation</li>
+          <li>Pharmacy stock by batch and expiry, with a quick sale screen</li>
+          <li>Reports for the owner on money, patients and drugs</li>
+          <li>Runs on one computer in the clinic, or online</li>
+        </ul>
+      </article>
+
+      <ul class="cards">
+        <li class="reveal">
+          <article class="card" aria-labelledby="p-maama">
+            <span class="status testing">In testing</span>
+            <h3 id="p-maama">Maama-Link</h3>
+            <p>A mobile app for mothers. It follows pregnancy, antenatal visits, delivery, postnatal care and child immunisation, and is built to keep working without internet.</p>
+            <p class="small">Android app, tested on a real phone.</p>
+          </article>
+        </li>
+        <li class="reveal">
+          <article class="card" aria-labelledby="p-school">
+            <span class="status planned">Planned</span>
+            <h3 id="p-school">School registration system</h3>
+            <p>A simple way for a primary school to register pupils and keep their records.</p>
+          </article>
+        </li>
+        <li class="reveal">
+          <article class="card" aria-labelledby="p-budget">
+            <span class="status planned">Planned</span>
+            <h3 id="p-budget">Personal budget app</h3>
+            <p>Monthly budgets and a record of income and spending, made for Uganda and UGX.</p>
+          </article>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="section" id="screens" aria-labelledby="screens-title">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="kicker">SMCMEDTECH</span>
+        <h2 id="screens-title">See it <em>working</em>.</h2>
+        <p>These are real screens from the system, filled with made-up demonstration patients.</p>
+      </div>
+
+      <div class="screen">
+        <div class="screen-text reveal">
+          <h3>One screen for the consultation</h3>
+          <p>Complaint, examination, diagnosis, tests, scans and prescription are on one page, with the vital signs from triage beside it. The bill builds up as the doctor works.</p>
+        </div>
+        <div class="stage reveal">
+          <div class="laptop tilt-right">
+            <div class="laptop-lid"><div class="laptop-screen"><img src="images/consult.webp" width="1280" height="900" loading="lazy" alt="The consultation page for a demonstration patient, with the history and examination form and the triage vital signs."></div></div>
+            <div class="laptop-base"></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="screen flip">
+        <div class="screen-text reveal">
+          <h3>Triage that shows who is most urgent</h3>
+          <p>Patients wait in one list with the most urgent first. A colour and a word mark each category, and a critical patient raises an alert on the screen.</p>
+          <ul class="legend" aria-label="Triage categories">
+            <li class="c1">Critical</li>
+            <li class="c2">Very urgent</li>
+            <li class="c3">Urgent</li>
+            <li class="c4">Routine</li>
+          </ul>
+        </div>
+        <div class="stage reveal">
+          <div class="laptop">
+            <div class="laptop-lid"><div class="laptop-screen"><img src="images/queue.webp" width="1280" height="760" loading="lazy" alt="The doctor's room queue listing patients with ticket numbers, triage category, vital signs and waiting time."></div></div>
+            <div class="laptop-base"></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="screen">
+        <div class="screen-text reveal">
+          <h3>Reports for the owner</h3>
+          <p>Money by month and by source, patients seen, diagnoses, waiting times, laboratory and scan work, and the drugs given out.</p>
+        </div>
+        <div class="stage reveal">
+          <div class="laptop tilt-right">
+            <div class="laptop-lid"><div class="laptop-screen"><img src="images/reports.webp" width="1280" height="1000" loading="lazy" alt="The reports page with coloured cards for money, patient and performance reports."></div></div>
+            <div class="laptop-base"></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="screen flip">
+        <div class="screen-text reveal">
+          <h3>Fits a phone screen too</h3>
+          <p>The administrator's dashboard also fits a phone, so the owner can look at the day without sitting at the computer.</p>
+        </div>
+        <div class="stage reveal">
+          <div class="iphone tilt-right">
+            <div class="iphone-screen"><img src="images/phone.webp" width="390" height="800" loading="lazy" alt="The dashboard on an iPhone-sized screen."></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="covers" aria-labelledby="covers-title">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="kicker">What it covers</span>
+        <h2 id="covers-title">Every department, <em>one</em> record for each patient.</h2>
+        <p>Each patient gets one number, for example <span class="tag-inline">2026-000123</span>, and every department adds to the same record.</p>
+      </div>
+      <ul class="covers">
+        <li class="reveal"><h3>Triage</h3><p>Register the patient, record vital signs and send them to the right department.</p></li>
+        <li class="reveal"><h3>Doctor's room</h3><p>Consultation form, diagnoses, tests, scans and prescriptions in one screen.</p></li>
+        <li class="reveal"><h3>Laboratory and scan</h3><p>Orders arrive from the doctor, results are entered and go back to the doctor.</p></li>
+        <li class="reveal"><h3>Pharmacy</h3><p>Stock by batch and expiry, a fast counter sale screen, and lists of out of stock and expiring items.</p></li>
+        <li class="reveal"><h3>Nursing and wards</h3><p>Beds, admitted patients and the drugs given on the ward.</p></li>
+        <li class="reveal"><h3>Obstetrics</h3><p>Antenatal visits, expected delivery date worked out from the last period, and maternity records.</p></li>
+        <li class="reveal"><h3>Cashier</h3><p>Bills, part payments, receipts, debts and a daily report.</p></li>
+        <li class="reveal"><h3>Owner controls</h3><p>Staff accounts and roles, approved devices, price lists and backups.</p></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="section" id="setup" aria-labelledby="setup-title">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="kicker">How it runs</span>
+        <h2 id="setup-title">Two ways to run it.</h2>
+        <p>Choose what suits the facility. The same system runs both ways.</p>
+      </div>
+      <ul class="ways">
+        <li class="reveal">
+          <h3>On your own computer</h3>
+          <p>Run one installer on a Windows computer. No internet is needed. Other computers and phones on the same Wi-Fi open it in a browser.</p>
+        </li>
+        <li class="reveal">
+          <h3>Online</h3>
+          <p>Staff sign in from any approved computer or phone. Only devices the owner has approved can open it.</p>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="section" id="demo" aria-labelledby="demo-title">
+    <div class="wrap demo-grid">
+      <div class="reveal">
+        <div class="section-head">
+          <span class="kicker">Request a demo</span>
+          <h2 id="demo-title">See it with <em>your</em> own questions.</h2>
+          <p>Fill in the short form. We will contact you to agree a time and show you the system.</p>
+        </div>
+        <ol class="steps">
+          <li><strong>Send the request</strong>Tell us who you are and which facility you work in.</li>
+          <li><strong>We contact you</strong>We call or message you to agree a time that suits you.</li>
+          <li><strong>We show the system</strong>You see the screens your staff would use and ask anything you like.</li>
+        </ol>
+      </div>
+
+      <div class="reveal">
+        <form class="form" id="demo-form" novalidate>
+          <div class="field-row">
+            <div class="field">
+              <label for="f-name">Your name</label>
+              <input id="f-name" name="name" type="text" autocomplete="name" required>
+            </div>
+            <div class="field">
+              <label for="f-facility">Facility name</label>
+              <input id="f-facility" name="facility" type="text" autocomplete="organization" required>
+            </div>
+          </div>
+          <div class="field-row">
+            <div class="field">
+              <label for="f-phone">Phone or WhatsApp number</label>
+              <input id="f-phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" required>
+            </div>
+            <div class="field">
+              <label for="f-size">Computers <span class="hint">(optional)</span></label>
+              <select id="f-size" name="size">
+                <option value="">Choose</option>
+                <option>1 computer</option>
+                <option>2 to 3 computers</option>
+                <option>4 to 10 computers</option>
+                <option>More than 10 computers</option>
+              </select>
+            </div>
+          </div>
+          <div class="field">
+            <label for="f-note">Anything you want to ask <span class="hint">(optional)</span></label>
+            <textarea id="f-note" name="note"></textarea>
+          </div>
+          <button class="button" type="submit">Prepare my request</button>
+          <p class="form-note">Nothing is sent until you tap send in the next step. We do not collect anything on this page.</p>
+        </form>
+
+        <div class="result" id="demo-result" hidden tabindex="-1">
+          <h3>Your request is ready</h3>
+          <p class="preview" id="demo-preview"></p>
+          <div class="actions">
+            <a class="button" id="demo-wa" href="https://wa.me/256757454025">Send on WhatsApp</a>
+            <a class="button plain" id="demo-mail" href="mailto:smcmedtechofficial@gmail.com">Send by email</a>
+          </div>
+          <p class="form-note">Your request is sent only when you press send in WhatsApp or in your email app.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="contact" id="contact" aria-labelledby="contact-title">
+    <div class="wrap">
+      <div class="contact-card reveal">
+        <h2 id="contact-title">Talk to us about your <em>facility</em>.</h2>
+        <p class="lead">Tell us how many departments and computers you have. We will show you the system and answer your questions.</p>
+        <ul class="contact-list">
+          <li class="contact-row"><span class="label">WhatsApp</span><span class="value">0757 454 025</span><a class="button" href="https://wa.me/256757454025">Open WhatsApp</a></li>
+          <li class="contact-row"><span class="label">Call</span><span class="value">0751 924 500</span><a class="button" href="tel:+256751924500">Call now</a></li>
+          <li class="contact-row"><span class="label">Email</span><span class="value">smcmedtechofficial@gmail.com</span><a class="button" href="mailto:smcmedtechofficial@gmail.com">Send an email</a></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-foot">
+  <div class="wrap">
+    <span>SMCMEDTECH, 2026</span>
+    <span>Hospital information system</span>
+  </div>
+</footer>
+</div>
+</div>
+
+<script>
+(function () {
+  var links = [].slice.call(document.querySelectorAll(".pane-nav a"));
+  var byId = {};
+  links.forEach(function (a) { byId[a.getAttribute("href").slice(1)] = a; });
+  function current(id) {
+    links.forEach(function (a) {
+      if (a === byId[id]) { a.setAttribute("aria-current", "true"); } else { a.removeAttribute("aria-current"); }
+    });
+  }
+  if ("IntersectionObserver" in window) {
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (e) { if (e.isIntersecting) { current(e.target.id); } });
+    }, { rootMargin: "-25% 0px -65% 0px" });
+    Object.keys(byId).forEach(function (id) { var el = document.getElementById(id); if (el) { io.observe(el); } });
+  }
+
+  var form = document.getElementById("demo-form");
+  if (!form) { return; }
+  var out = document.getElementById("demo-result");
+  function val(id) { return (document.getElementById(id).value || "").trim(); }
+  form.addEventListener("submit", function (e) {
+    e.preventDefault();
+    if (!form.checkValidity()) { form.reportValidity(); return; }
+    var lines = ["Hello SMCMEDTECH, I would like to see a demo.", "Name: " + val("f-name"), "Facility: " + val("f-facility"), "Phone: " + val("f-phone")];
+    if (val("f-size")) { lines.push("Computers: " + val("f-size")); }
+    if (val("f-note")) { lines.push("Question: " + val("f-note")); }
+    var text = lines.join("\n");
+    document.getElementById("demo-wa").href = "https://wa.me/256757454025?text=" + encodeURIComponent(text);
+    document.getElementById("demo-mail").href = "mailto:smcmedtechofficial@gmail.com?subject=" + encodeURIComponent("Demo request: " + val("f-facility")) + "&body=" + encodeURIComponent(text);
+    document.getElementById("demo-preview").textContent = text;
+    out.hidden = false;
+    out.scrollIntoView({ block: "nearest" });
+    out.focus();
+  });
+})();
+</script>
+
+</body>
+</html>
