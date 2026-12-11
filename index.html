@@ -207,22 +207,27 @@ section[id] { scroll-margin-top: 4.5rem; }
 .project-main ul { display: grid; gap: .7rem; align-content: center; }
 .project-main li { position: relative; padding-left: 1.6rem; }
 .project-main li::before { content: ""; position: absolute; left: 0; top: .62em; width: .8rem; height: 2px; background: var(--red); }
-.project-maama { display: grid; gap: 1.75rem 3rem; grid-template-columns: minmax(0, 1fr); align-items: center; margin-top: 1.25rem; padding: clamp(1.5rem, 3.5vw, 2.5rem); background: var(--rose-soft); border-radius: 24px; }
-@media (min-width: 72rem) { .project-maama { grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); } }
-.maama-text { display: grid; gap: .8rem; align-content: start; justify-items: start; }
+.project-maama { display: grid; gap: 1.5rem; grid-template-columns: minmax(0, 1fr); margin-top: 1.25rem; padding: clamp(1.5rem, 3.5vw, 2.5rem); background: var(--rose-soft); border-radius: 24px; }
+.maama-text { display: grid; gap: .8rem 3rem; align-content: start; justify-items: start; }
 .maama-text h3 { font-size: clamp(2.4rem, 4vw, 3.2rem); }
 .maama-text p { color: var(--muted); }
 .maama-text .small { font-size: .88rem; }
 .maama-text ul { display: grid; gap: .6rem; margin-block: .4rem; }
 .maama-text li { position: relative; padding-left: 1.6rem; }
 .maama-text li::before { content: ""; position: absolute; left: 0; top: .62em; width: .8rem; height: 2px; background: var(--red); }
-.phones { display: flex; justify-content: center; align-items: center; gap: clamp(.4rem, 1.6vw, 1.1rem); padding: .5rem 0 1rem; }
-.phones .iphone { flex: 0 1 13rem; min-width: 0; width: auto; padding: .35rem; border-radius: 1.9rem; }
-.phones .iphone-screen { border-radius: 1.55rem; }
-.phones .iphone-screen::before { height: .8rem; top: .4rem; }
-.phones .iphone-screen img { object-position: top center; }
-.phones .iphone.flat { transform: none; }
-@media (max-width: 40rem) { .phones .iphone, .phones .iphone.tilt-right { transform: none; padding: .25rem; border-radius: 1.2rem; } .phones .iphone-screen { border-radius: 1rem; } .phones .iphone-screen::before { height: .5rem; top: .3rem; } .phones .iphone::after { display: none; } }
+@media (min-width: 72rem) {
+  .maama-text { grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); }
+  .maama-text > * { grid-column: 1; }
+  .maama-text > ul { grid-column: 2; grid-row: 1 / span 4; align-self: center; }
+}
+.phone-strip { min-width: 0; max-width: 100%; overflow-x: auto; scroll-snap-type: x mandatory; padding: 1.75rem .5rem 2.75rem; scrollbar-width: thin; }
+.strip-list { display: flex; width: max-content; gap: clamp(.5rem, 2vw, 1.5rem); }
+.phone-strip:focus-visible { outline: 3px solid var(--red); outline-offset: 2px; border-radius: 12px; }
+.phone-strip li { flex: none; scroll-snap-align: center; padding: 0; }
+.phone-strip li::before { content: none; }
+.phone-strip img { height: clamp(24rem, 62vw, 33rem); width: auto; max-width: none; filter: drop-shadow(0 18px 20px rgba(70, 20, 45, .32)); }
+.strip-nav { display: flex; flex-wrap: wrap; align-items: center; gap: .75rem; }
+.strip-nav .hint { color: var(--muted); font-size: .88rem; margin-right: auto; }
 .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr)); gap: 1.25rem; margin-top: 1.25rem; }
 .card { display: grid; gap: .7rem; align-content: start; padding: 1.6rem; background: var(--surface); border: 1px solid var(--line); border-radius: 20px; box-shadow: var(--shadow); }
 .card h3 { font-size: 2rem; }
@@ -442,10 +447,21 @@ section[id] { scroll-margin-top: 4.5rem; }
           </ul>
           <p class="small">Android app, tested on a real phone.</p>
         </div>
-        <div class="stage phones">
-          <div class="iphone"><div class="iphone-screen"><img src="images/maama-home.webp" width="552" height="1205" loading="lazy" alt="The Maama-Link home screen with a card to add a pregnancy, the next visit, an Emergency help card, four quick buttons and the bottom menu."></div></div>
-          <div class="iphone flat"><div class="iphone-screen"><img src="images/maama-cycle.webp" width="552" height="1190" loading="lazy" alt="The My cycle screen with a calendar for December 2026 showing period days, higher chance days, the ovulation day and a summary of the cycle."></div></div>
-          <div class="iphone tilt-right"><div class="iphone-screen"><img src="images/maama-lock.webp" width="552" height="1214" loading="lazy" alt="The Maama-Link locked screen with an Unlock button and a note that the red Emergency button works without unlocking."></div></div>
+        <div class="phone-strip" id="phone-strip" role="region" aria-label="Maama-Link screens" tabindex="0">
+          <ul class="strip-list">
+            <li><img src="images/ph-home.webp" width="508" height="878" loading="lazy" alt="The Maama-Link home screen with a card to add a pregnancy, the next visit, an Emergency help card and four quick buttons."></li>
+            <li><img src="images/ph-due.webp" width="383" height="888" loading="lazy" alt="The home screen with a ring showing the pregnancy weeks, an estimated due date, a daily check-in and a daily reminder."></li>
+            <li><img src="images/ph-aboutcycle.webp" width="354" height="818" loading="lazy" alt="The About your cycle screen asking whether periods are regular, how long the cycle is and how long the period lasts."></li>
+            <li><img src="images/ph-cycle.webp" width="569" height="1139" loading="lazy" alt="The My cycle screen with a December calendar showing period days, higher chance days and the ovulation day."></li>
+            <li><img src="images/ph-account.webp" width="437" height="912" loading="lazy" alt="The My account screen with My details, My health facility, App lock, Backup and restore, Phone reminders and Contact us."></li>
+            <li><img src="images/ph-backup.webp" width="490" height="878" loading="lazy" alt="The Backup and restore screen saying that automatic backup to Google Drive is on."></li>
+            <li><img src="images/ph-lock.webp" width="409" height="857" loading="lazy" alt="The locked screen with an Unlock button and a note that the Emergency button works without unlocking."></li>
+          </ul>
+        </div>
+        <div class="strip-nav">
+          <span class="hint">Swipe or use the buttons to see more screens.</span>
+          <button class="button plain" type="button" id="strip-prev">Previous</button>
+          <button class="button plain" type="button" id="strip-next">Next</button>
         </div>
       </article>
 
@@ -678,6 +694,21 @@ section[id] { scroll-margin-top: 4.5rem; }
       entries.forEach(function (e) { if (e.isIntersecting) { current(e.target.id); } });
     }, { rootMargin: "-25% 0px -65% 0px" });
     Object.keys(byId).forEach(function (id) { var el = document.getElementById(id); if (el) { io.observe(el); } });
+  }
+
+  var strip = document.getElementById("phone-strip");
+  var prev = document.getElementById("strip-prev");
+  var next = document.getElementById("strip-next");
+  if (strip && prev && next) {
+    var step = function () { return Math.max(strip.clientWidth * 0.8, 240); };
+    var reduce = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    var go = function (dir) { strip.scrollBy({ left: dir * step(), behavior: reduce ? "auto" : "smooth" }); };
+    prev.addEventListener("click", function () { go(-1); });
+    next.addEventListener("click", function () { go(1); });
+    strip.addEventListener("keydown", function (e) {
+      if (e.key === "ArrowRight") { e.preventDefault(); go(1); }
+      if (e.key === "ArrowLeft") { e.preventDefault(); go(-1); }
+    });
   }
 
   var form = document.getElementById("demo-form");
