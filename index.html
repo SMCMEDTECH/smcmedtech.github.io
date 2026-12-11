@@ -24,6 +24,7 @@
   --line: #e2dfd2;
   --sage: #9caf88;
   --sage-soft: #e8eddf;
+  --rose-soft: #fbe6ee;
   --sage-text: #3f5c30;
   --red: #e8412c;
   --red-button: #d2371f;
@@ -51,6 +52,7 @@
     --muted: #a6b5a3;
     --line: #2a392d;
     --sage-soft: #1d2b20;
+    --rose-soft: #2a1a22;
     --sage-text: #b6c9a2;
     --red-button: #ff6a55;
     --on-red: #1a0b08;
@@ -66,6 +68,7 @@
   --muted: #a6b5a3;
   --line: #2a392d;
   --sage-soft: #1d2b20;
+  --rose-soft: #2a1a22;
   --sage-text: #b6c9a2;
   --red-button: #ff6a55;
   --on-red: #1a0b08;
@@ -204,6 +207,22 @@ section[id] { scroll-margin-top: 4.5rem; }
 .project-main ul { display: grid; gap: .7rem; align-content: center; }
 .project-main li { position: relative; padding-left: 1.6rem; }
 .project-main li::before { content: ""; position: absolute; left: 0; top: .62em; width: .8rem; height: 2px; background: var(--red); }
+.project-maama { display: grid; gap: 1.75rem 3rem; grid-template-columns: minmax(0, 1fr); align-items: center; margin-top: 1.25rem; padding: clamp(1.5rem, 3.5vw, 2.5rem); background: var(--rose-soft); border-radius: 24px; }
+@media (min-width: 72rem) { .project-maama { grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); } }
+.maama-text { display: grid; gap: .8rem; align-content: start; justify-items: start; }
+.maama-text h3 { font-size: clamp(2.4rem, 4vw, 3.2rem); }
+.maama-text p { color: var(--muted); }
+.maama-text .small { font-size: .88rem; }
+.maama-text ul { display: grid; gap: .6rem; margin-block: .4rem; }
+.maama-text li { position: relative; padding-left: 1.6rem; }
+.maama-text li::before { content: ""; position: absolute; left: 0; top: .62em; width: .8rem; height: 2px; background: var(--red); }
+.phones { display: flex; justify-content: center; align-items: center; gap: clamp(.4rem, 1.6vw, 1.1rem); padding: .5rem 0 1rem; }
+.phones .iphone { flex: 0 1 13rem; min-width: 0; width: auto; padding: .35rem; border-radius: 1.9rem; }
+.phones .iphone-screen { border-radius: 1.55rem; }
+.phones .iphone-screen::before { height: .8rem; top: .4rem; }
+.phones .iphone-screen img { object-position: top center; }
+.phones .iphone.flat { transform: none; }
+@media (max-width: 40rem) { .phones .iphone, .phones .iphone.tilt-right { transform: none; padding: .25rem; border-radius: 1.2rem; } .phones .iphone-screen { border-radius: 1rem; } .phones .iphone-screen::before { height: .5rem; top: .3rem; } .phones .iphone::after { display: none; } }
 .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr)); gap: 1.25rem; margin-top: 1.25rem; }
 .card { display: grid; gap: .7rem; align-content: start; padding: 1.6rem; background: var(--surface); border: 1px solid var(--line); border-radius: 20px; box-shadow: var(--shadow); }
 .card h3 { font-size: 2rem; }
@@ -410,15 +429,27 @@ section[id] { scroll-margin-top: 4.5rem; }
         </ul>
       </article>
 
+      <article class="project-maama reveal" aria-labelledby="p-maama">
+        <div class="maama-text">
+          <span class="status testing">In testing</span>
+          <h3 id="p-maama">Maama-Link</h3>
+          <p>A mobile app for mothers. It follows pregnancy, antenatal visits, delivery, postnatal care and child immunisation, and is built to keep working without internet.</p>
+          <ul>
+            <li>Opens on the phone with no login, and records stay on the phone</li>
+            <li>Locks with your fingerprint or a PIN, and backs up to your own Google Drive</li>
+            <li>An Emergency button on every screen</li>
+            <li>My cycle shows period days and an estimate of the ovulation day</li>
+          </ul>
+          <p class="small">Android app, tested on a real phone.</p>
+        </div>
+        <div class="stage phones">
+          <div class="iphone"><div class="iphone-screen"><img src="images/maama-home.webp" width="552" height="1205" loading="lazy" alt="The Maama-Link home screen with a card to add a pregnancy, the next visit, an Emergency help card, four quick buttons and the bottom menu."></div></div>
+          <div class="iphone flat"><div class="iphone-screen"><img src="images/maama-cycle.webp" width="552" height="1190" loading="lazy" alt="The My cycle screen with a calendar for December 2026 showing period days, higher chance days, the ovulation day and a summary of the cycle."></div></div>
+          <div class="iphone tilt-right"><div class="iphone-screen"><img src="images/maama-lock.webp" width="552" height="1214" loading="lazy" alt="The Maama-Link locked screen with an Unlock button and a note that the red Emergency button works without unlocking."></div></div>
+        </div>
+      </article>
+
       <ul class="cards">
-        <li class="reveal">
-          <article class="card" aria-labelledby="p-maama">
-            <span class="status testing">In testing</span>
-            <h3 id="p-maama">Maama-Link</h3>
-            <p>A mobile app for mothers. It follows pregnancy, antenatal visits, delivery, postnatal care and child immunisation, and is built to keep working without internet.</p>
-            <p class="small">Android app, tested on a real phone.</p>
-          </article>
-        </li>
         <li class="reveal">
           <article class="card" aria-labelledby="p-school">
             <span class="status planned">Planned</span>
