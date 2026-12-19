@@ -226,6 +226,25 @@ section[id] { scroll-margin-top: 4.5rem; }
 .phone-strip li { flex: none; scroll-snap-align: center; padding: 0; }
 .phone-strip li::before { content: none; }
 .phone-strip img { height: clamp(24rem, 62vw, 33rem); width: auto; max-width: none; filter: drop-shadow(0 18px 20px rgba(70, 20, 45, .32)); }
+.project-urit { display: grid; gap: 1.5rem; margin-top: 1.25rem; padding: clamp(1.5rem, 3.5vw, 2.5rem); background: var(--surface); border: 1px solid var(--line); border-radius: 24px; box-shadow: var(--shadow); }
+.urit-text { display: grid; gap: .8rem 3rem; align-content: start; justify-items: start; }
+.urit-text h3 { font-size: clamp(2.4rem, 4vw, 3.2rem); }
+.urit-text p { color: var(--muted); }
+.urit-text .small { font-size: .88rem; }
+.urit-text ul { display: grid; gap: .6rem; margin-block: .4rem; }
+.urit-text li { position: relative; padding-left: 1.6rem; }
+.urit-text li::before { content: ""; position: absolute; left: 0; top: .62em; width: .8rem; height: 2px; background: var(--red); }
+@media (min-width: 72rem) {
+  .urit-text { grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); }
+  .urit-text > * { grid-column: 1; }
+  .urit-text > ul { grid-column: 2; grid-row: 1 / span 4; align-self: center; }
+}
+.shot-strip { min-width: 0; max-width: 100%; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: thin; border-radius: 16px; }
+.shot-strip:focus-visible { outline: 3px solid var(--red); outline-offset: 2px; }
+.shot-list { display: flex; }
+.shot-list li { flex: 0 0 100%; scroll-snap-align: start; padding: 0; }
+.shot-list li::before { content: none; }
+.shot-list img { display: block; width: 100%; height: auto; border-radius: 16px; }
 .strip-nav { display: flex; flex-wrap: wrap; align-items: center; gap: .75rem; }
 .strip-nav .hint { color: var(--muted); font-size: .88rem; margin-right: auto; }
 .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr)); gap: 1.25rem; margin-top: 1.25rem; }
@@ -432,6 +451,34 @@ section[id] { scroll-margin-top: 4.5rem; }
           <li>Reports for the owner on money, patients and drugs</li>
           <li>Runs on one computer in the clinic, or online</li>
         </ul>
+      </article>
+
+      <article class="project-urit reveal" aria-labelledby="p-urit">
+        <div class="urit-text">
+          <span class="status">Available now</span>
+          <h3 id="p-urit">URIT-5160 Results</h3>
+          <p>A Windows program for the laboratory. It receives the blood count from the URIT-5160 haematology analyzer over the cable as soon as the machine finishes, and turns it into a clean report that you can correct and print on normal A4 paper.</p>
+          <ul>
+            <li>Results arrive by themselves, with no typing and no copying</li>
+            <li>Click any detail on the preview to correct it, add a comment, then verify</li>
+            <li>Prints on a normal A4 page with your facility name and logo</li>
+            <li>Every result gets its own lab number, so repeated Sample IDs do not confuse patients</li>
+            <li>Works without internet, and results stay on your own computer</li>
+          </ul>
+          <p class="small">Made for the URIT-5160. URIT-5160 is a product of its maker, and SMCMEDTECH is an independent company. Pictures show made-up demonstration patients.</p>
+        </div>
+        <div class="shot-strip" id="urit-strip" role="region" aria-label="URIT-5160 Results pictures" tabindex="0">
+          <ul class="shot-list">
+            <li><img src="images/urit-results-arrive.webp" width="1600" height="900" loading="lazy" alt="The URIT-5160 Results screen for a demonstration patient, with a New result card that appeared by itself when the analyzer finished, and the headline Results arrive by themselves."></li>
+            <li><img src="images/urit-edit-print.webp" width="1600" height="900" loading="lazy" alt="The editable report preview next to the printed A4 page, with the headline Edit the preview, print on normal paper."></li>
+            <li><img src="images/urit-lab-numbers.webp" width="1600" height="900" loading="lazy" alt="The result list with a lab number such as 19-12-004 on every result, and the headline Every result gets its own lab number."></li>
+          </ul>
+        </div>
+        <div class="strip-nav">
+          <span class="hint">Swipe or use the buttons to see the next picture.</span>
+          <button class="button plain" type="button" id="urit-prev">Previous</button>
+          <button class="button plain" type="button" id="urit-next">Next</button>
+        </div>
       </article>
 
       <article class="project-maama reveal" aria-labelledby="p-maama">
@@ -696,11 +743,12 @@ section[id] { scroll-margin-top: 4.5rem; }
     Object.keys(byId).forEach(function (id) { var el = document.getElementById(id); if (el) { io.observe(el); } });
   }
 
-  var strip = document.getElementById("phone-strip");
-  var prev = document.getElementById("strip-prev");
-  var next = document.getElementById("strip-next");
-  if (strip && prev && next) {
-    var step = function () { return Math.max(strip.clientWidth * 0.8, 240); };
+  function setupStrip(stripId, prevId, nextId, fraction) {
+    var strip = document.getElementById(stripId);
+    var prev = document.getElementById(prevId);
+    var next = document.getElementById(nextId);
+    if (!(strip && prev && next)) { return; }
+    var step = function () { return Math.max(strip.clientWidth * fraction, 240); };
     var reduce = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
     var go = function (dir) { strip.scrollBy({ left: dir * step(), behavior: reduce ? "auto" : "smooth" }); };
     prev.addEventListener("click", function () { go(-1); });
@@ -710,6 +758,8 @@ section[id] { scroll-margin-top: 4.5rem; }
       if (e.key === "ArrowLeft") { e.preventDefault(); go(-1); }
     });
   }
+  setupStrip("phone-strip", "strip-prev", "strip-next", 0.8);
+  setupStrip("urit-strip", "urit-prev", "urit-next", 1);
 
   var form = document.getElementById("demo-form");
   if (!form) { return; }
